@@ -1,5 +1,3 @@
-## How to use Git 
-
 [This is a good video to watch](https://www.youtube.com/watch?v=U8GBXvdmHT4)
 
 ### Fork the repository (You should only need to do this once)
